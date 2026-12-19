@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "islamic-calculator.X2ldC1",
-    "slug": "islamic-calculator.X2ldC1",
+    "name": "Mizan",
+    "slug": "mizan-islamic-tools",
+    "scheme": "mizan",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +21,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
